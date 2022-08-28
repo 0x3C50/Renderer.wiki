@@ -20,14 +20,16 @@ The screen render event is only emitted when a screen is present, and no overlay
 
 # Registering event handlers
 To register an event handler, you need to have a method ready for handling the event, and a registerer. Example:
-## EventHandler.java
+
+`EventHandler.java`
 ```java
 @EventListener(EventType.BLOCK_ENTITY_RENDER)
 void blockEntityRendered(BlockEntityRenderEvent event) {
     // use event here
 }
 ```
-## ModMain.java
+
+`ModMain.java`
 ```java
 @Override
 public void onInitializeClient() {
