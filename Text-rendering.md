@@ -1,6 +1,6 @@
 The renderer library provides easy access to font rendering.
 
-# Warning
+# Performance issues
 The TTFFontRenderer implementation isn't the most performant, but does its job well enough if you know what you're doing.
 
 # Example
