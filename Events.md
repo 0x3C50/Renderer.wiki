@@ -7,14 +7,15 @@ The renderer library emits events for various things happening in the game.
 - The hud being rendered <sup>[note 2](#note-2)</sup> (`HUD_RENDER`)
 - The world being rendered (`WORLD_RENDER`)
 - A screen being rendered <sup>[note 3](#note-3)</sup> (`SCREEN_RENDER`)
+## Quirks
 
-## Note 1
+### Note 1
 Block rendering in minecraft is a bit different than, for example, entity rendering, minecraft renders the blocks when they need to be updated, then caches them inside of a VBO for each chunk. This means, that the BLOCK_RENDER event will only be emitted for every block that needs to be updated, when it needs to be updated. **NOT** every frame.
 
-## Note 2
+### Note 2
 The hud render event is only emitted when the F1 key is not toggled.
 
-## Note 3
+### Note 3
 The screen render event is only emitted when a screen is present, and no overlay is.
 
 # Registering event handlers
