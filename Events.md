@@ -46,3 +46,5 @@ The PRE shift is emitted **before** an event happens. Here you can cancel the ev
 
 ## POST
 The POST shift is emitted **after** or **when** an event happens. Here you can, for example, render your own content.
+
+Cancelling the event here won't do anything, but will not throw an exception either.
