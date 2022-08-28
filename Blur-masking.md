@@ -25,3 +25,4 @@ void hudRendered(RenderEvent event) {
     }, 16);
 }
 ```
+![image](https://user-images.githubusercontent.com/99053360/187074271-0392fff5-485c-4acd-bcd2-5b454a182ce3.png)
