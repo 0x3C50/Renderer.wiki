@@ -1,0 +1,1 @@
+The glow framebuffer is the 2nd of the 3 extra framebuffers. It works the same as the [Blur framebuffer](https://github.com/0x3C50/Renderer/wiki/Blur-masking), except it makes things glow instead of act as a mask for blurring.
