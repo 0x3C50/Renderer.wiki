@@ -1,1 +1,0 @@
-The renderer library provides an easy way to convert colors to their RGBA or ARGB counterparts. See [`Colors.java`](https://github.com/0x3C50/Renderer/blob/master/src/main/java/me/x150/renderer/renderer/color/Colors.java). The javadoc explains everything in detail.
