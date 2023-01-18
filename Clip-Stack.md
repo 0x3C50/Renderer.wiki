@@ -1,7 +1,7 @@
 Scissoring can be used to limit rendering to a specific area of the screen. This is implemented by the `ClipStack` class.
 
 ## Instancing
-While you **can** instance ClipStack, it is generally not recommended, unless you have a lot of experience and know what you're doing. Use `ClipStack.globalInstance` instead, if you just need access to an instance of ClipStack.
+While you **can** instantiate ClipStack, it is generally not recommended, unless you have a lot of experience and know what you're doing. Use `ClipStack.globalInstance` instead, if you just need access to an instance of ClipStack.
 
 ## Defining a new scissor area
 To add a new scissor window, use `clipStack.addWindow(matrixStack, new Rectangle(fromX, fromY, toX, toY));`. This will automatically transform the provided area with matrixStack, as to not break when transforms are applied.
