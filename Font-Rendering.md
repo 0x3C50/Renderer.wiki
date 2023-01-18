@@ -12,7 +12,7 @@ FontRenderer renderer = new FontRenderer(new Font[] {font}, 9f);
 ```
 
 ## Drawing
-The `FontRenderer` class provides basic drawing capabilities, including the minecraft color formatting standard using the `§` sign.
+The `FontRenderer` class provides basic drawing capabilities, including the minecraft color formatting standard using the `§` sign. To draw text using the font, call `.drawString(matrixStack, text, x, y, r, g, b, a)`. Similarly, `.drawCenteredString` works the same as `.drawString`, except that it centers the text on the X axis.
 
 ### Example
 ```java
