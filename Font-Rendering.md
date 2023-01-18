@@ -3,6 +3,8 @@ The renderer library provides an efficient and easy way to render high-resolutio
 ## Getting the font ready
 To do this, you first need to get your `Font` object loaded, and then pass it into the `FontRenderer` class.
 
+The font renderer has backup support, which means that you can supply multiple fonts. If the first font doesn't have the requested glyph, the second one is searched. If that one doesn't have it either, the third one is searched, etc. If no font has the glyph, the "missing glyph" symbol is drawn.
+
 ### Example
 ```java
 Font font = new Font("JetBrains Mono", Font.PLAIN, 18); // size doesn't matter here
