@@ -1,17 +1,12 @@
-Events are used by the library to broadcast certain things happening. Currently, only 2 events are broadcasted: `RenderEvent.World` and `.Hud`.
+Events are used by the library to broadcast certain things happening. Currently, only 2 events are used: `WORLD` and `HUD` render events.
 
-## Listening for events
-To make a new event listener, make a new class for your events, a new method in said class that accepts one parameter, that being the event it wants to listen to. Annotate that method with `@MessageSubscription`. Then, to register the event handler, call `Events.manager.registerSubscribers(new EventHandler());`
+This library uses fabric's event system, more information on it specifically can be found on their docs.
 
-### Example
-```java
-class EventHandler {
-    @MessageSubscription
-    void onHud(RenderEvent.Hud hudEvent) {}
-}
-// in your mod main:
-Events.manager.registerSubscribers(new EventHandler());
-```
+## Available events
+The available events can be found in `RenderEvents`, and currently are `WORLD` and `HUD`.
 
-## Unregistering from events
-To unregister your handler class from the event system, use `Events.manager.unregister(EventHandler.class);`
+## Registering
+To subscribe to an event, use `RenderEvents.EVENT_TYPE.register(matrixStack -> {});`. The lambda is the event listener, and gets called with the relevant MatrixStack once the event gets emitted.
+
+## Unregistering
+You can't stop a registered event from listening, but you can make it stop executing. If your method should only run based on some condition, add a check for that condition at the top of your listener and `return;` if it isn't met.
