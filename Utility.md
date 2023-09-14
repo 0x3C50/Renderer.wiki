@@ -31,7 +31,7 @@ Utilities for working with the Renderer2d / Renderer3d classes.
 `registerBufferedImageTexture(identifier, bufferedImage)` registers the provided `bufferedImage` under the `identifier` identifier, which can then be used to draw it in the game.
 
 ### Projecting world coordinates into screen coordinates
-`worldSpaceToScreenSpace(vec3d)` can project the given world coordinate (`vec3d`) into screen space. This will **only work when called on the hud**. Can be combined with `screenSpaceCoordinateIsVisible(vec3d)`, to determine if something is on screen or not.
+`worldSpaceToScreenSpace(vec3d)` can project the given world coordinate (`vec3d`) into screen space. Can be combined with `screenSpaceCoordinateIsVisible(vec3d)`, to determine if something is on screen or not.
 
 #### Example
 ```java
@@ -44,7 +44,7 @@ if (RendererUtils.screenSpaceCoordinateIsVisible(screenSpace)) {
 ```
 
 ### Projecting screen coordinates into world coordinates
-Similarly, you can also reverse the previous step. Using `screenSpaceToWorldSpace(x, y, farPlane)`, you can convert certain screen coordinates (x, y) into world coordinates. Combining this with a raycast from farPlane = 0 to farPlane = 1, you can determine the precise position of a point on the screen in the world. **This will only work when called on the world render event**
+Similarly, you can also reverse the previous step. Using `screenSpaceToWorldSpace(x, y, farPlane)`, you can convert certain screen coordinates (x, y) into world coordinates. Combining this with a raycast from farPlane = 0 to farPlane = 1, you can determine the precise position of a point on the screen in the world.
 
 #### Example
 ```java
